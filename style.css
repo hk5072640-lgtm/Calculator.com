@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    padding: 40px;
+    background-color: #E0E0E0;
+}
+.h1{
+    margin: 0 auto;
+    margin-top: 200px;
+    border-collapse: separate;
+    border-spacing: 15px;
+    border-radius: 50px;
+background: #e0e0e0;
+box-shadow:  20px 20px 60px #bebebe,
+             -20px -20px 60px #ffffff;    
+}
+td{
+    
+   border-radius: 150px;
+background: #e0e0e0;
+box-shadow:  5px 5px 11px #a8a8a8,
+             -5px -5px 11px #ffffff;          
+   padding: 40px;    
+}
+.search{
+    padding-left: 40px;  
+}
+.search {
+    height: 100px;
+    text-align: right;
+    padding-right: 30px;
+    font-size: 32px;
+    font-family: sans-serif;
+}
+.h2{
+
+    padding-left: 40px;
+}
+.h2:active{
+    scale: 0.9;
+    cursor: pointer;
+}
+.h2:hover{
+         cursor: pointer;   
+}
+
+
+  
+
